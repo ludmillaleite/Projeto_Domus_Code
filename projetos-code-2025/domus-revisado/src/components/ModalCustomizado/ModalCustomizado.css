@@ -1,0 +1,55 @@
+.botaoModalCancelar {
+    padding: 10px 24px;
+  border-radius: var(--radius-md);
+  background-color: #f1f5f9;
+  color: #475569;
+  border: 1px solid #cbd5e1;
+  font-size: 15px;
+  font-weight: 600;
+  font-family: var(--fontComplementar);
+  cursor: pointer;
+  transition: all 0.2s ease;
+/* padding: 10px 10px;
+border-radius: 10px;
+background-color: var(--corBackground);
+font-size: 24px;
+font-family: var(--fontComplementar);
+box-shadow: 0 4px 4px 0 #00000025;
+cursor: pointer; */
+}
+
+.botaoModalCancelar:hover {
+  background-color: #e2e8f0;
+  color: #1e293b;
+}
+.botaoSubmitModal {
+  padding: 10px 28px;
+  border-radius: var(--radius-md);
+  background-color: var(--corPrincipal);
+  color: #ffffff;
+  border: none;
+  font-size: 15px;
+  font-weight: 600;
+  font-family: var(--fontComplementar);
+  box-shadow: 0 4px 6px -1px rgba(27, 92, 136, 0.2);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.botaoSubmitModal:hover {
+  background-color: var(--corPrincipalHover);
+  box-shadow: 0 10px 15px -3px rgba(27, 92, 136, 0.3);
+  transform: translateY(-1px);
+}
+.botaoSubmitModal:active {
+  transform: translateY(0);
+}
+
+/* .botaoSubmitModal{
+padding: 10px 100px;
+border-radius: 10px;
+background-color: var(--corPrincipal);
+font-size: 24px;
+font-family: var(--fontComplementar);
+box-shadow: 0 4px 4px 0 #00000025;
+cursor: pointer;
+} */

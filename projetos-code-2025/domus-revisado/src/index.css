@@ -1,0 +1,44 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Manrope", system-ui;
+}
+
+:root {
+  /* --corBackground: #d6dae4; */
+  --corBackground: #e6ecf2;
+  --corPrincipal: #1B5C88;
+  --corPrincipalHover: #15486B;
+  --corFontClara: #FFFFFF;
+  /* --corFontEscura: #000000; */
+  --corFontEscura: #1E293B;
+  --corMuted: #64748B;
+  --corBorder: #E2E8F0;
+  --alturaRodape: 60px;
+  /* --contComplementar: "Manrope", sans-serif; */
+  --contComplementar: "Manrope", sans-serif;
+  --fontComplementar: "Manrope", sans-serif;
+  
+  --shadow-sm: 0 1px 3px 0 rgba(0, 0, 0, 0.05), 0 1px 2px -1px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.05), 0 4px 6px -4px rgba(0, 0, 0, 0.05);
+  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.05), 0 8px 10px -6px rgba(0, 0, 0, 0.05);
+  
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+}
+/* 
+body {
+  background-color: var(--corBackground);
+} */
+
+body {
+  background: linear-gradient(135deg, rgba(230, 236, 242, 0.95) 0%, rgba(230, 236, 242, 0.95) 100%),
+              url('./assets/eletrodomestico.png') repeat;
+  background-size: 280px;
+  color: var(--corFontEscura);
+  min-height: 100vh;
+}

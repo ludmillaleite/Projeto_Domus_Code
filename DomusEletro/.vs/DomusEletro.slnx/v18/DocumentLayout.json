@@ -1,0 +1,69 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\56597327802\\source\\repos\\DomusEletro\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B91CE502-47A3-0C99-13B0-4B30ABBFF851}|DomusEletro\\DomusEletro.csproj|c:\\users\\56597327802\\source\\repos\\domuseletro\\domuseletro\\controllers\\produtoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B91CE502-47A3-0C99-13B0-4B30ABBFF851}|DomusEletro\\DomusEletro.csproj|solutionrelative:domuseletro\\controllers\\produtoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B91CE502-47A3-0C99-13B0-4B30ABBFF851}|DomusEletro\\DomusEletro.csproj|c:\\users\\56597327802\\source\\repos\\domuseletro\\domuseletro\\services\\melhoradordedescricao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B91CE502-47A3-0C99-13B0-4B30ABBFF851}|DomusEletro\\DomusEletro.csproj|solutionrelative:domuseletro\\services\\melhoradordedescricao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B91CE502-47A3-0C99-13B0-4B30ABBFF851}|DomusEletro\\DomusEletro.csproj|c:\\users\\56597327802\\source\\repos\\domuseletro\\domuseletro\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B91CE502-47A3-0C99-13B0-4B30ABBFF851}|DomusEletro\\DomusEletro.csproj|solutionrelative:domuseletro\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\56597327802\\source\\repos\\DomusEletro\\DomusEletro\\Program.cs",
+              "RelativeDocumentMoniker": "DomusEletro\\Program.cs",
+              "ToolTip": "C:\\Users\\56597327802\\source\\repos\\DomusEletro\\DomusEletro\\Program.cs",
+              "RelativeToolTip": "DomusEletro\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T21:45:52.856Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MelhoradorDeDescricao.cs",
+              "DocumentMoniker": "C:\\Users\\56597327802\\source\\repos\\DomusEletro\\DomusEletro\\Services\\MelhoradorDeDescricao.cs",
+              "RelativeDocumentMoniker": "DomusEletro\\Services\\MelhoradorDeDescricao.cs",
+              "ToolTip": "C:\\Users\\56597327802\\source\\repos\\DomusEletro\\DomusEletro\\Services\\MelhoradorDeDescricao.cs",
+              "RelativeToolTip": "DomusEletro\\Services\\MelhoradorDeDescricao.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAMwCYAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T21:15:36.394Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProdutosController.cs",
+              "DocumentMoniker": "C:\\Users\\56597327802\\source\\repos\\DomusEletro\\DomusEletro\\Controllers\\ProdutosController.cs",
+              "RelativeDocumentMoniker": "DomusEletro\\Controllers\\ProdutosController.cs",
+              "ToolTip": "C:\\Users\\56597327802\\source\\repos\\DomusEletro\\DomusEletro\\Controllers\\ProdutosController.cs",
+              "RelativeToolTip": "DomusEletro\\Controllers\\ProdutosController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-10T17:09:48.079Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

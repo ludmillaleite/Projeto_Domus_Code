@@ -1,0 +1,514 @@
+{
+  "users": [
+    {
+      "email": "domus@geladeiras.com",
+      "senha": "1234"
+    }
+  ],
+  "produtos": [
+    {
+      "nome": "Geladeira Brastemp Frost Free Branca",
+      "categorias": [
+        "Geladeiras"
+      ],
+      "descricao": "A Geladeira Brastemp Frost Free Branca combina funcionalidade e estilo para sua cozinha. Com um design moderno e espaçoso, ela se integra perfeitamente ao ambiente, oferecendo ampla capacidade para armazenar todos os seus alimentos e bebidas de forma organizada. Graças à tecnologia Frost Free, o descongelamento manual é coisa do passado, eliminando a formação de gelo e garantindo a praticidade no seu dia a dia. Isso significa mais tempo para você e sua família, e menos preocupação com a manutenção do aparelho. Além disso, a facilidade de limpeza é um diferencial, mantendo seu refrigerador sempre higienizado e pronto para uso. Escolha Brastemp e tenha a certeza de um produto durável, eficiente e que otimiza sua rotina.",
+      "imagens": [
+        "Geladeira Brastemp Frost Free Branca.png"
+      ],
+      "id": "g1",
+      "preco": 5000,
+      "peso": null,
+      "descricaoCurta": "Geladeira Brastemp Frost Free: design moderno, espaçosa e sem acúmulo de gelo. Mais praticidade e organização para sua cozinha."
+    },
+    {
+      "nome": "Geladeira Electrolux Frost Free ",
+      "categorias": [
+        "Geladeiras"
+      ],
+      "descricao": "Descubra a praticidade e eficiência da Geladeira Electrolux Frost Free, projetada para otimizar sua rotina e preservar seus alimentos com excelência. Com seu sistema de degelo automático, você nunca mais precisará se preocupar com o acúmulo de gelo, garantindo um funcionamento contínuo e mais higiênico. Este eletrodoméstico combina design moderno com funcionalidade superior, oferecendo amplo espaço interno e soluções inteligentes para uma organização impecável de seus mantimentos. A tecnologia Frost Free da Electrolux assegura um desempenho excepcional, mantendo a temperatura ideal e contribuindo para a economia de energia. Invista em qualidade de vida com uma geladeira que une durabilidade, conveniência e o reconhecimento de uma marca líder no mercado.",
+      "imagens": [
+        "Geladeira Electrolux Frost Free .png"
+      ],
+      "id": "g2",
+      "preco": 10000,
+      "peso": null,
+      "descricaoCurta": "Geladeira Electrolux Frost Free: praticidade e eficiência com degelo automático. Otimiza a organização e preserva alimentos, garantindo desempenho superior e economia no dia a dia."
+    },
+    {
+      "nome": "Geladeira Electrolux Frost Free Inverter 540L",
+      "categorias": [
+        "Geladeiras"
+      ],
+      "descricao": "A Geladeira Electrolux Frost Free Inverter 540L é a solução perfeita para quem busca eficiência e espaço na cozinha. Com sua impressionante capacidade de 540 litros, oferece amplo armazenamento para todas as suas compras, ideal para famílias grandes ou para quem gosta de ter tudo à mão. A tecnologia Frost Free elimina completamente a necessidade de descongelamento manual, proporcionando maior praticidade no dia a dia. Seu inovador motor Inverter garante uma economia significativa de energia elétrica, contribuindo para um orçamento doméstico mais equilibrado. Além disso, opera de forma excepcionalmente silenciosa, mantendo a tranquilidade do seu lar. Escolha a Geladeira Electrolux para uma experiência de conservação de alimentos superior, aliando performance, sustentabilidade e um design moderno que se integra perfeitamente ao seu ambiente.",
+      "imagens": [
+        "Geladeira Electrolux Frost Free Inverter 540L.png"
+      ],
+      "id": "g3",
+      "preco": 6500,
+      "peso": null,
+      "descricaoCurta": "Geladeira Electrolux Frost Free Inverter 540L: alta capacidade e praticidade com tecnologia Inverter para economia de energia e funcionamento silencioso."
+    },
+    {
+      "nome": "Geladeira French Door premiun",
+      "categorias": [
+        "Geladeiras"
+      ],
+      "descricao": "Transforme sua cozinha em um espaço de pura elegância e funcionalidade com a Geladeira French Door Premium. Projetada para quem busca o que há de melhor em eletrodomésticos, esta geladeira combina um design sofisticado com a máxima praticidade. Sua capacidade interna generosa e compartimentos inteligentemente distribuídos garantem a organização perfeita de seus alimentos, mantendo-os frescos por muito mais tempo. Desfrute de um ambiente culinário moderno e integrado, onde cada detalhe foi pensado para otimizar sua experiência diária. Esta geladeira premium não é apenas um eletrodoméstico, mas uma peça central que eleva o estilo de qualquer cozinha, criando um conjunto harmonioso e altamente eficiente. Ideal para quem valoriza desempenho superior e um visual impecável.",
+      "imagens": [
+        "Geladeira French Door Premiun.png"
+      ],
+      "id": "g4",
+      "preco": 8000,
+      "peso": null,
+      "descricaoCurta": "A Geladeira French Door Premium combina design sofisticado com funcionalidade superior para uma cozinha moderna e organizada, mantendo seus alimentos frescos e seu ambiente elegante."
+    },
+    {
+      "nome": "Geladeira Frost Free Branca Panasonic",
+      "categorias": [
+        "Geladeiras"
+      ],
+      "descricao": "A Geladeira Frost Free Branca Panasonic é a escolha perfeita para quem busca eficiência, design e praticidade na cozinha. Com seu sistema de refrigeração Frost Free, você nunca mais precisará se preocupar com o descongelamento manual, garantindo mais tempo para o que realmente importa. Seu interior espaçoso e inteligentemente projetado oferece organização otimizada para todos os seus alimentos. Graças à tecnologia de refrigeração uniforme da Panasonic, frutas, vegetais e laticínios permanecem frescos e saborosos por muito mais tempo, reduzindo o desperdício e economizando seu dinheiro. Seu acabamento branco elegante se integra harmoniosamente a qualquer decoração, adicionando um toque de sofisticação ao ambiente. Escolha Panasonic e transforme sua experiência na cozinha com um eletrodoméstico que une beleza, performance e inovação.",
+      "imagens": [
+        "Geladeira Frost Free Branca Panasonic.png"
+      ],
+      "id": "g5",
+      "preco": 3200,
+      "peso": null,
+      "descricaoCurta": "A Geladeira Frost Free Panasonic oferece design elegante, refrigeração uniforme para alimentos frescos por mais tempo e praticidade total. Perfeita para sua cozinha moderna."
+    },
+    {
+      "nome": "Geladeira Frost Free French Door 554L",
+      "categorias": [
+        "Geladeiras"
+      ],
+      "descricao": "Descubra a Geladeira Frost Free French Door 554L, a escolha ideal para quem busca funcionalidade e estilo na cozinha. Com seu amplo espaço interno, oferece capacidade generosa para armazenar alimentos e bebidas de forma organizada, perfeita para famílias que precisam de praticidade. Seu design sofisticado, caracterizado pelas elegantes portas francesas, transforma o ambiente, agregando um toque de modernidade e requinte. Além da estética impecável, esta geladeira conta com tecnologia de refrigeração avançada, garantindo a conservação prolongada dos seus alimentos sem a incômoda formação de gelo, graças ao sistema Frost Free. Experimente a combinação perfeita de eficiência, durabilidade e um visual deslumbrante que só a Geladeira French Door 554L pode oferecer, tornando sua vida mais fácil e sua cozinha mais bonita.",
+      "imagens": [
+        "Geladeira Frost Free French Door 554L.png"
+      ],
+      "id": "g6",
+      "preco": 8000,
+      "peso": null,
+      "descricaoCurta": "Geladeira French Door 554L: amplo espaço interno, design sofisticado e tecnologia Frost Free avançada para conservação perfeita e estilo na sua cozinha."
+    },
+    {
+      "nome": "Forno Elétrico Britânia 50L",
+      "categorias": [
+        "Fornos"
+      ],
+      "descricao": "Descubra a praticidade e eficiência do Forno Elétrico Britânia 50L, o aliado perfeito para sua cozinha. Com uma generosa capacidade de 50 litros, este forno versátil permite preparar desde refeições diárias até pratos especiais para toda a família e amigos. Sua funcionalidade abrange assar bolos e pães, gratinar massas e legumes, e dourar carnes com perfeição, garantindo resultados deliciosos e crocantes sempre. Desenvolvido para oferecer preparos rápidos e eficientes, o Forno Elétrico Britânia otimiza seu tempo na cozinha, proporcionando mais momentos de lazer. Invista em um eletrodoméstico que combina funcionalidade, design moderno e simplifica seu dia a dia.",
+      "imagens": [
+        "Forno eletrico britania 50L.jpg"
+      ],
+      "id": "f1",
+      "preco": 723,
+      "peso": null,
+      "descricaoCurta": "Forno Elétrico Britânia 50L: praticidade e eficiência. Asse, gratine e doure suas receitas favoritas com rapidez, ideal para o dia a dia."
+    },
+    {
+      "nome": "Forno Elétrico de Bancada",
+      "categorias": [
+        "Fornos"
+      ],
+      "descricao": "Transforme a sua experiência culinária com este forno elétrico de bancada, a escolha ideal para quem busca eficiência e otimização de espaço. Com um design compacto e moderno, ele se integra perfeitamente a qualquer cozinha, sendo uma solução prática para o dia a dia. Este eletrodoméstico oferece precisão superior ao assar e aquecer seus pratos, garantindo resultados deliciosos com facilidade. É a ferramenta perfeita para rotinas dinâmicas, permitindo o preparo rápido de diversas receitas sem abrir mão da qualidade. Desfrute de um equipamento que une funcionalidade, versatilidade e excelente desempenho térmico. Adquira um item essencial que facilita o seu cotidiano e eleva a performance gastronômica do seu lar com praticidade e muita precisão.",
+      "imagens": [
+        "Forno eletrico de bancada.jpg"
+      ],
+      "id": "f2",
+      "preco": 479,
+      "peso": null,
+      "descricaoCurta": "Forno elétrico compacto e eficiente, ideal para assar e aquecer com precisão. Prático para o dia a dia, ele otimiza o espaço da cozinha e atende rotinas dinâmicas."
+    },
+    {
+      "nome": "Liquidificador Philco",
+      "categorias": [
+        "Liquidificadores"
+      ],
+      "descricao": "Transforme a rotina na sua cozinha com o Liquidificador Philco, um equipamento essencial que combina potência e eficiência para garantir resultados impecáveis em todas as suas receitas. Desenvolvido para facilitar o preparo de sucos, vitaminas, molhos e massas, este aparelho tritura ingredientes com total facilidade, economizando o seu tempo precioso. Com diversas opções de velocidade, você terá o controle necessário para alcançar a textura ideal em cada alimento, desde os mais leves até os mais densos. Além de oferecer um desempenho superior, o design moderno e a durabilidade reconhecida da marca Philco tornam este item um investimento indispensável para quem busca praticidade, segurança e qualidade no dia a dia gastronômico. Eleve o nível das suas criações culinárias com a performance inigualável que só a Philco pode proporcionar.",
+      "imagens": [
+        "Liquidificador Philco.jpg"
+      ],
+      "id": "l1",
+      "preco": 119.9,
+      "peso": null,
+      "descricaoCurta": "Potente e versátil, o Liquidificador Philco facilita o preparo de diversas receitas, oferecendo várias velocidades e alta performance para garantir a textura ideal em cada prato."
+    },
+    {
+      "nome": "Liquidificador Portátil",
+      "categorias": [
+        "Liquidificadores"
+      ],
+      "descricao": "Transforme sua rotina com o Liquidificador Portátil, o companheiro ideal para um estilo de vida saudável e dinâmico. Desenvolvido para oferecer máxima conveniência, este aparelho é leve e recarregável, permitindo que você prepare seus sucos, shakes e vitaminas favoritos em qualquer lugar, a qualquer hora. Seja no trabalho, na academia ou durante uma viagem, sua bebida fresca estará sempre ao seu alcance. Esqueça as limitações de tomadas e desfrute da liberdade de preparar bebidas nutritivas com facilidade. A praticidade total no dia a dia está garantida, proporcionando mais agilidade e bem-estar para suas refeições. Mantenha-se hidratado e nutrido sem abrir mão da qualidade e do sabor.",
+      "imagens": [
+        "Liquidificador Portatil.jpg"
+      ],
+      "id": "l2",
+      "preco": 149.99,
+      "peso": null,
+      "descricaoCurta": "Liquidificador Portátil: leve e recarregável para sucos e shakes em qualquer lugar. Praticidade e bem-estar para seu dia a dia."
+    },
+    {
+      "nome": "Liquidificador Turbo",
+      "categorias": [
+        "Liquidificadores"
+      ],
+      "descricao": "Transforme sua cozinha com o Liquidificador Turbo, o aliado perfeito para quem busca eficiência e praticidade no preparo de receitas. Projetado para oferecer alto desempenho, este liquidificador robusto é ideal para lidar com misturas mais pesadas e ingredientes desafiadores. Sua potência extra garante que você triture tudo com rapidez e sem esforço, desde gelo e frutas congeladas até massas densas e molhos cremosos. Perfeito para receitas intensas que exigem consistência impecável, ele eleva o nível das suas criações culinárias. Experimente a combinação de força e agilidade, economizando tempo e garantindo resultados profissionais em cada preparo. Invista em um equipamento que simplifica seu dia a dia e expande suas possibilidades na cozinha.",
+      "imagens": [
+        "Liquidificador Turbo.jpg"
+      ],
+      "id": "l3",
+      "preco": 199.99,
+      "peso": null,
+      "descricaoCurta": "O Liquidificador Turbo oferece potência extra e alto desempenho para triturar tudo com rapidez, ideal para receitas intensas e misturas pesadas. Sua cozinha mais eficiente."
+    },
+    {
+      "nome": "Micro-ondas Branco Philco",
+      "categorias": [
+        "microondas"
+      ],
+      "descricao": "Descubra a praticidade e o estilo que o Micro-ondas Branco Philco pode trazer para sua cozinha. Com um design clean e moderno, ele se integra perfeitamente a qualquer decoração, adicionando um toque de sofisticação e funcionalidade. Este eletrodoméstico essencial vai muito além do básico, oferecendo funções inteligentes que garantem o aquecimento rápido e o descongelamento eficiente dos seus alimentos, preservando o sabor e a textura. Desfrute de refeições preparadas com agilidade e conveniência, liberando mais tempo para você. Escolha a qualidade e a confiabilidade da marca Philco para otimizar seu dia a dia na cozinha com este micro-ondas versátil e elegante.",
+      "imagens": [
+        "Microondas branco philco.jpg"
+      ],
+      "id": "m1",
+      "preco": 699,
+      "peso": null,
+      "descricaoCurta": "Micro-ondas Philco com design clean e funções práticas. Aquece e descongela eficientemente, otimizando seu tempo na cozinha."
+    },
+    {
+      "nome": "Micro-ondas Electrolux",
+      "categorias": [
+        "microondas"
+      ],
+      "descricao": "Descubra a revolução na sua cozinha com o Micro-ondas Electrolux, projetado para oferecer tecnologia de ponta e praticidade incomparável no seu dia a dia. Com um design moderno e elegante, este eletrodoméstico não apenas complementa a estética do seu ambiente, mas transforma a maneira como você prepara suas refeições. Equipado com funções inteligentes, ele garante um aquecimento uniforme e um descongelamento preciso, preservando o sabor e a textura dos seus alimentos. Diga adeus ao tempo perdido e às refeições mal preparadas. A eficiência Electrolux assegura que seus pratos fiquem prontos mais rapidamente e com resultados perfeitos, economizando energia e otimizando seu tempo. Experimente a conveniência de ter tecnologia avançada ao seu alcance, simplificando sua rotina culinária e elevando a experiência gastronômica em sua casa.",
+      "imagens": [
+        "Microondas Electrolux.jpg"
+      ],
+      "id": "m2",
+      "preco": 899,
+      "peso": null,
+      "descricaoCurta": "Micro-ondas Electrolux: tecnologia e praticidade para sua cozinha. Funções inteligentes garantem aquecimento e descongelamento perfeitos, otimizando seu tempo com eficiência e um design moderno."
+    },
+    {
+      "nome": "Sanduicheira Britânia Antiaderente",
+      "categorias": [
+        "Sanduicheiras"
+      ],
+      "descricao": "Descubra a praticidade e eficiência da Sanduicheira Britânia Antiaderente, a escolha perfeita para quem busca agilidade e sabor no dia a dia. Com suas placas antiaderentes de alta qualidade, você prepara lanches deliciosos e saudáveis sem se preocupar com resíduos, garantindo uma limpeza incrivelmente fácil. O aquecimento rápido otimiza seu tempo, permitindo que você desfrute de sanduíches quentinhos e crocantes em poucos minutos. Seu design compacto e operação simples tornam-na ideal para qualquer cozinha, proporcionando uma experiência culinária descomplicada e eficiente. Desfrute da facilidade de preparar refeições rápidas e saborosas para toda a família com este eletrodoméstico indispensável. Leve já a sua Sanduicheira Britânia e transforme suas pausas para o lanche em momentos de puro prazer e conveniência.",
+      "imagens": [
+        "Sanduicheira Britania antiaderente.jpg"
+      ],
+      "id": "s1",
+      "preco": 229.9,
+      "peso": null,
+      "descricaoCurta": "Prepare lanches deliciosos sem grudar e com total praticidade. A Sanduicheira Britânia oferece aquecimento rápido e limpeza fácil, otimizando seu tempo na cozinha."
+    },
+    {
+      "nome": "Sanduicheira & Grill Black",
+      "categorias": [
+        "Sanduicheiras"
+      ],
+      "descricao": "A Sanduicheira & Grill Black da marca Black é a solução perfeita para quem busca praticidade e sabor no dia a dia. Com um design moderno e elegante, este aparelho multifuncional vai transformar suas refeições, permitindo grelhar, aquecer e selar uma variedade de alimentos de forma rápida e eficiente. Prepare deliciosos sanduíches quentes, grelhe carnes, frangos e legumes, ou aqueça lanches com total facilidade. Sua versatilidade a torna um item indispensável em qualquer cozinha, ideal para cafés da manhã, almoços rápidos ou jantares descomplicados. Desfrute de refeições saudáveis e saborosas com a agilidade que você precisa, otimizando seu tempo e elevando a qualidade dos seus pratos. Leve a eficiência e a conveniência para sua casa com a Sanduicheira & Grill Black.",
+      "imagens": [
+        "Sanduicheira E Grill Black.jpg"
+      ],
+      "id": "s2",
+      "preco": 139.9,
+      "peso": null,
+      "descricaoCurta": "A Sanduicheira & Grill Black multifuncional grelha, aquece e sela alimentos com rapidez. Perfeita para refeições práticas e saborosas no seu dia a dia."
+    },
+    {
+      "nome": "Sanduicheira Mondial",
+      "categorias": [
+        "Sanduicheiras"
+      ],
+      "descricao": "Prepare lanches deliciosos de forma rápida e eficiente com a Sanduicheira Mondial, o aliado perfeito para a sua rotina agitada. Com um design compacto e funcional, este eletrodoméstico ocupa pouco espaço na sua bancada, sendo ideal para cozinhas de todos os tamanhos. Suas placas antiaderentes garantem que o preparo seja descomplicado, evitando que os alimentos grudem e facilitando significativamente a limpeza após o uso. Graças ao seu sistema de aquecimento uniforme, seus sanduíches ficam crocantes e perfeitamente tostados por igual em poucos minutos. Seja no café da manhã ou em um lanche rápido à tarde, a Mondial oferece a praticidade e a qualidade que você busca para tornar seus momentos gastronômicos muito mais prazerosos e otimizados, proporcionando sempre o melhor resultado com o mínimo de esforço.",
+      "imagens": [
+        "Sanduicheira Mondial.jpg"
+      ],
+      "id": "s3",
+      "preco": 159.9,
+      "peso": null,
+      "descricaoCurta": "Sanduicheira Mondial: prática e compacta, possui placas antiaderentes e aquecimento uniforme para lanches crocantes prontos em poucos minutos, garantindo facilidade e rapidez no seu dia a dia."
+    },
+    {
+      "nome": "Cafeteira Multifuncional",
+      "categorias": [
+        "Cafeteiras"
+      ],
+      "descricao": "Desfrute da experiência completa do café com a nossa Cafeteira Multifuncional, projetada para os amantes de uma boa xícara. Com sua incrível versatilidade, ela prepara diversos tipos de café, desde um espresso intenso a um cappuccino cremoso, adaptando-se perfeitamente ao seu paladar e ao de seus convidados. Sua operação prática e eficiente garante que você economize tempo precioso em sua rotina diária, sem abrir mão do sabor e da qualidade. Esqueça as escolhas limitadas e mergulhe em um mundo de aromas e sabores, transformando cada momento do seu dia em uma pausa deliciosa e revigorante. Adicione mais variedade e prazer à sua vida com esta cafeteira essencial para qualquer cozinha moderna.",
+      "imagens": [
+        "Cafeteira multifuncional.jpg"
+      ],
+      "id": "c1",
+      "preco": 160,
+      "peso": null,
+      "descricaoCurta": "Descubra a Cafeteira Multifuncional: versátil, prepara diversos cafés com praticidade e eficiência. Ideal para quem ama variedade e otimizar a rotina matinal."
+    },
+    {
+      "nome": "Cafeteira de Café Expresso",
+      "categorias": [
+        "Cafeteiras"
+      ],
+      "descricao": "Desfrute da autêntica experiência de um café espresso no conforto do seu lar com esta elegante cafeteira. Projetada para extrair o máximo sabor e aroma, ela garante espressos encorpados e cremosos a cada xícara, transformando seus momentos de pausa em um ritual de puro prazer. Sua tecnologia avançada assegura a pressão ideal para um preparo perfeito, resultando em uma bebida rica e intensa, digna dos melhores cafés. Além da qualidade superior da extração, esta cafeteira oferece um preparo rápido, ideal para o dia a dia agitado, sem comprometer a excelência do sabor. Com um design sofisticado, ela adiciona um toque de modernidade e elegância à sua cozinha, provando que a sofisticação está ao alcance de todos. Simplifique sua rotina e eleve sua experiência com café.",
+      "imagens": [
+        "Cafeteira de café expresso.jpg"
+      ],
+      "id": "c2",
+      "preco": 149,
+      "peso": null,
+      "descricaoCurta": "Desfrute de espressos encorpados e cremosos em casa. Preparo rápido, pressão ideal e design sofisticado, elevando sua experiência com café a um novo nível de sabor e elegância."
+    },
+    {
+      "nome": "Micro-Ondas Brastemp 20 Litros Cor Inox Espelhado",
+      "categorias": [
+        "microondas"
+      ],
+      "descricao": "O Micro-Ondas Brastemp de 20 Litros na elegante cor Inox Espelhado é a solução perfeita para quem busca praticidade e estilo na cozinha. Compacto e versátil, ele se integra harmoniosamente a qualquer ambiente, otimizando o espaço sem abrir mão da eficiência. Com um design moderno e sofisticado, este micro-ondas não apenas aquece e descongela seus alimentos com agilidade, mas também adiciona um toque de requinte ao seu lar. Suas funções práticas de pré-preparo facilitam o dia a dia, permitindo que você desfrute de refeições deliciosas com menos esforço. A marca Brastemp garante a qualidade e durabilidade que você merece, transformando a rotina na cozinha em uma experiência mais agradável e eficiente. Ideal para refeições rápidas e para quem valoriza a conveniência.",
+      "imagens": [
+        "Micro-Ondas Brastemp 20 Litros Cor Inox Espelhado Com Funções Pré-Preparo   - Bms20ar 110V.jpg"
+      ],
+      "id": "m3",
+      "preco": 549.9,
+      "peso": null,
+      "descricaoCurta": "Micro-Ondas Brastemp 20L Inox Espelhado. Compacto, versátil e com funções práticas de pré-preparo. Agilidade e estilo para sua cozinha."
+    },
+    {
+      "nome": "Micro-Ondas Mondial 20L Cor Inox Espelhado",
+      "categorias": [
+        "microondas"
+      ],
+      "descricao": "O Micro-Ondas Mondial 20L Inox Espelhado é a escolha perfeita para quem busca eficiência e estilo na cozinha. Com seu acabamento em inox espelhado, ele adiciona um toque de modernidade e sofisticação ao ambiente, além de ser fácil de limpar e manter. Este eletrodoméstico foi projetado para aquecer seus alimentos de forma rápida e uniforme, garantindo refeições práticas e saborosas no seu dia a dia. Sua capacidade de 20 litros é ideal para as necessidades da família moderna, proporcionando conveniência sem ocupar muito espaço. Desfrute da agilidade e da tecnologia que só a Mondial oferece, transformando a rotina da sua cozinha em uma experiência muito mais agradável. Invista em praticidade e design para seu lar.",
+      "imagens": [
+        "Micro-Ondas Mondial 20 Litros Cor Inox Espelhado.jpg"
+      ],
+      "id": "m4",
+      "preco": 479.9,
+      "peso": null,
+      "descricaoCurta": "Micro-Ondas Mondial 20L Inox Espelhado: design moderno e aquecimento rápido. Praticidade e elegância para sua cozinha."
+    },
+    {
+      "nome": "Micro-ondas Midea 20L Branco e Preto",
+      "categorias": [
+        "microondas"
+      ],
+      "descricao": "Transforme a sua rotina na cozinha com o Micro-ondas Midea de 20 litros, um eletrodoméstico que une funcionalidade e estilo. Com um elegante acabamento em branco e preto, este aparelho se adapta perfeitamente a qualquer decoração, trazendo modernidade ao seu ambiente. Sua tecnologia eficiente garante um aquecimento rápido e uniforme dos alimentos, proporcionando praticidade incomparável para o seu dia a dia. Projetado com controles intuitivos e fáceis de manusear, este modelo de 220V oferece uma operação simplificada, ideal para quem busca otimizar o tempo sem abrir mão da qualidade. Seja para descongelar ingredientes ou preparar refeições rápidas, o Midea é o aliado indispensável para tornar suas tarefas culinárias muito mais ágeis, seguras e prazerosas, garantindo resultados excepcionais em cada uso.",
+      "imagens": [
+        "Micro-ondas Midea 20L Branco e Preto 220V MRAS22.jpg"
+      ],
+      "id": "m5",
+      "preco": 599.9,
+      "peso": null,
+      "descricaoCurta": "Prático e elegante, o Micro-ondas Midea 20L combina design moderno com tecnologia eficiente, oferecendo aquecimento rápido e controles intuitivos para simplificar o preparo das suas refeições diárias."
+    },
+    {
+      "nome": "Microondas Philco 25L Espelhado ",
+      "categorias": [
+        "microondas"
+      ],
+      "descricao": "O Microondas Philco 25L Espelhado é a escolha perfeita para quem busca eficiência e estilo na cozinha. Com sua generosa capacidade de 25 litros, ele atende às necessidades de famílias e indivíduos, permitindo preparar ou aquecer uma variedade de pratos com facilidade. O destaque fica por conta do seu design espelhado, que confere um toque de modernidade e sofisticação ao ambiente, integrando-se harmoniosamente a qualquer decoração. Além da estética, a tecnologia de aquecimento uniforme Philco garante que seus alimentos sejam preparados de maneira homogênea, sem pontos frios, proporcionando refeições sempre deliciosas e quentes por igual. Simplifique seu dia a dia e eleve a experiência culinária com este aparelho que une funcionalidade e beleza.",
+      "imagens": [
+        "Microondas Philco 25L Pme25 Espelhado 127v.jpg"
+      ],
+      "id": "m6",
+      "preco": 449,
+      "peso": null,
+      "descricaoCurta": "Microondas Philco 25L: Capacidade ideal, design espelhado elegante e aquecimento uniforme. Praticidade e sofisticação para sua cozinha, garantindo refeições perfeitas."
+    },
+    {
+      "nome": "Forno Elétrico Grill De Bancada 66L Giratório Suggar, 127V",
+      "categorias": [
+        "Fornos"
+      ],
+      "descricao": "Eleve o nível das suas preparações culinárias com o Forno Elétrico de Bancada Suggar, um aliado indispensável para quem busca praticidade e sabor inigualável. Com uma generosa capacidade de 66 litros, este eletrodoméstico oferece o espaço ideal para assar pratos grandes, sendo perfeito para reuniões em família ou eventos especiais. Seu sistema de grill giratório garante um assado uniforme, deixando carnes suculentas e douradas exatamente como você deseja. Com design moderno e funcionamento prático em 127V, o forno Suggar facilita o seu dia a dia na cozinha, permitindo resultados dignos de chef com muito mais agilidade. Invista em qualidade, durabilidade e sofisticação para o preparo de suas receitas favoritas, transformando cada refeição em uma experiência gastronômica memorável com a confiança da marca Suggar.",
+      "imagens": [
+        "Forno Elétrico Grill De Bancada 66L Giratório Suggar 127V.jpg"
+      ],
+      "id": "f3",
+      "preco": 899.9,
+      "peso": null,
+      "descricaoCurta": "Forno Elétrico Suggar de 66L com grill giratório para assados uniformes e suculentos. Praticidade, grande capacidade e design moderno para elevar suas receitas com eficiência e qualidade."
+    },
+    {
+      "nome": "Forno Philco 38L Assa & Grilla",
+      "categorias": [
+        "Fornos"
+      ],
+      "descricao": "O Forno Philco 38L Assa & Grilla é a solução ideal para quem busca praticidade e eficiência na cozinha. Com uma capacidade interna generosa, este eletrodoméstico permite o preparo de diversas receitas, desde assados suculentos até pratos gratinados com perfeição. Sua versatilidade garante que você possa grelhar e assar com facilidade, proporcionando resultados profissionais no conforto do seu lar. O design moderno e funcional da Philco complementa qualquer ambiente, unindo tecnologia e facilidade de uso para o seu dia a dia. Seja para um almoço de família ou um jantar rápido, este forno oferece o desempenho necessário para elevar a qualidade das suas refeições, garantindo sempre sabor e textura impecáveis em todas as suas criações culinárias. Aproveite a robustez e a confiança de uma marca líder.",
+      "imagens": [
+        "Forno Philco 38L Assa & Grilla.jpg"
+      ],
+      "id": "f4",
+      "preco": 649.9,
+      "peso": null,
+      "descricaoCurta": "Forno Philco 38L versátil e eficiente, ideal para assar e grelhar com perfeição, proporcionando praticidade e resultados profissionais no preparo das suas receitas diárias."
+    },
+    {
+      "nome": "Forno Elétrico 42L Family II, Mondial 1600W 220V",
+      "categorias": [
+        "Fornos"
+      ],
+      "descricao": "Apresentamos o Forno Elétrico 42L Family II da Mondial, a escolha perfeita para otimizar sua cozinha. Com uma capacidade generosa de 42 litros e potência de 1600W, este forno foi projetado pensando nas necessidades das famílias modernas. Prepare refeições deliciosas e variadas, desde assados suculentos a gratinados crocantes, com facilidade e precisão. Sua alta potência garante um cozimento rápido e uniforme, economizando seu tempo precioso. Versátil e eficiente, o Family II permite que você explore um mundo de possibilidades culinárias, tornando cada refeição um momento especial. Desfrute da praticidade e da qualidade que só a Mondial pode oferecer, transformando a arte de cozinhar em uma experiência mais prazerosa e descomplicada para todos.",
+      "imagens": [
+        "Forno Elétrico 42L Family II, Mondial 1600W 220V.jpg"
+      ],
+      "id": "f5",
+      "preco": 799.9,
+      "peso": null,
+      "descricaoCurta": "Forno Elétrico Mondial Family II 42L, 1600W, ideal para famílias. Prepare refeições deliciosas com praticidade e eficiência para todos. Sua cozinha merece essa versatilidade."
+    },
+    {
+      "nome": "Forno Elétrico DuoCook 30L",
+      "categorias": [
+        "Fornos"
+      ],
+      "descricao": "O Forno Elétrico DuoCook de 30 litros é a solução ideal para quem busca eficiência e praticidade na hora de preparar refeições deliciosas. Com um design compacto e funcional, este eletrodoméstico oferece o espaço perfeito para assar, dourar e gratinar diversos tipos de alimentos com precisão profissional. Seja para o dia a dia ou para ocasiões especiais, sua tecnologia permite um cozimento uniforme, garantindo resultados saborosos que vão surpreender sua família. Além de otimizar o tempo na cozinha, o DuoCook é fácil de manusear e se adapta perfeitamente a diferentes rotinas culinárias. Invista em um equipamento versátil que transforma sua experiência gastronômica, oferecendo durabilidade, qualidade impecável e o desempenho necessário para facilitar todas as suas receitas favoritas de forma rápida e segura.",
+      "imagens": [
+        "Forno Elétrico DuoCook 30L.jpg"
+      ],
+      "id": "f6",
+      "preco": 549.9,
+      "peso": null,
+      "descricaoCurta": "O Forno Elétrico DuoCook de 30L oferece cozimento eficiente, uniforme e prático, sendo a escolha ideal para preparar refeições deliciosas com facilidade, versatilidade e resultados profissionais em sua cozinha."
+    },
+    {
+      "nome": "Sanduicheira E Grill Black",
+      "categorias": [
+        "Sanduicheiras"
+      ],
+      "descricao": "Transforme a sua rotina na cozinha com a versátil Sanduicheira e Grill Black, a solução ideal para quem busca praticidade sem abrir mão do sabor. Desenvolvida com tecnologia de aquecimento uniforme, ela garante que seus sanduíches fiquem perfeitamente selados e crocantes em poucos minutos. Além disso, suas placas possuem um revestimento antiaderente de alta qualidade, o que facilita não apenas o preparo de grelhados suculentos, mas também a limpeza diária, evitando que os alimentos grudem. Seja para um café da manhã reforçado ou um lanche rápido durante a tarde, este eletrodoméstico é o aliado perfeito para otimizar o seu tempo, proporcionando refeições deliciosas e saudáveis com total facilidade. Invista na eficiência da marca Black e eleve o nível das suas preparações culinárias com um design compacto, resistente e extremamente funcional para o seu dia a dia.",
+      "imagens": [
+        "Sanduicheira E Grill Black.jpg"
+      ],
+      "id": "s1",
+      "preco": 120,
+      "peso": null,
+      "descricaoCurta": "Prática e versátil, a Sanduicheira e Grill Black oferece aquecimento uniforme e placas antiaderentes, facilitando o preparo de lanches rápidos e grelhados saudáveis com total facilidade e rapidez."
+    },
+    {
+      "nome": "Sanduicheira Elétrica Electrolux",
+      "categorias": [
+        "Sanduicheiras"
+      ],
+      "descricao": "Eleve a qualidade dos seus lanches com a Sanduicheira Elétrica Electrolux ESG20, um eletrodoméstico que une sofisticação e máxima eficiência na sua cozinha. Com um elegante design em inox, este modelo não apenas embeleza o ambiente, mas também garante durabilidade e resistência para o uso diário. Graças à sua potência de 750W, você desfrutará de um preparo ágil e uniforme, perfeito para a rotina agitada. As placas antiaderentes de alta qualidade permitem que você grelhe sanduíches com perfeição, sem que os alimentos grudem, facilitando muito a limpeza após o uso. Compacta e funcional, a Electrolux oferece a solução ideal para quem busca praticidade, sabor e modernidade em cada refeição, proporcionando resultados profissionais de forma simples e rápida no conforto do seu lar.",
+      "imagens": [
+        "Sanduicheira Elétrica Electrolux ESG20 Inox 750W Antiaderente Grill Lanche Chapa 110V.jpg"
+      ],
+      "id": "s2",
+      "preco": 139,
+      "peso": null,
+      "descricaoCurta": "A Sanduicheira Electrolux ESG20 oferece design em inox, 750W de potência e placas antiaderentes, garantindo lanches rápidos, saborosos e uma limpeza prática para o seu dia a dia."
+    },
+    {
+      "nome": "Sanduicheira Elgin BlackHeat",
+      "categorias": [
+        "Sanduicheiras"
+      ],
+      "descricao": "Transforme a sua rotina na cozinha com a Sanduicheira Elgin BlackHeat, um eletrodoméstico que une design moderno e alta performance em um formato compacto, ideal para qualquer bancada. Esqueça a demora no preparo dos seus lanches: a BlackHeat oferece um sistema de aquecimento rápido, garantindo que seu pão fique dourado e crocante em poucos minutos. Suas placas com revestimento antiaderente de alta qualidade evitam que os alimentos grudem, facilitando tanto a montagem do seu sanduíche quanto a limpeza posterior. Seja para um café da manhã reforçado ou um lanche prático à tarde, esta sanduicheira é a aliada perfeita para quem busca agilidade sem abrir mão do sabor e da qualidade. Invista em praticidade e garanta refeições deliciosas todos os dias com a confiança que apenas a marca Elgin pode proporcionar.",
+      "imagens": [
+        "Sanduicheira Elgin BlackHeat.jpg"
+      ],
+      "id": "s3",
+      "preco": 100,
+      "peso": null,
+      "descricaoCurta": "Sanduicheira Elgin BlackHeat: moderna, compacta e com aquecimento rápido. Possui placas antiaderentes para lanches crocantes e fáceis de preparar, garantindo máxima praticidade e agilidade no seu dia a dia."
+    },
+    {
+      "nome": "Liquidificador Mondial Turbo Power Vermelho",
+      "categorias": [
+        "Liquidificadores"
+      ],
+      "descricao": "O Liquidificador Mondial Turbo Power na cor vermelha é a escolha perfeita para quem busca praticidade e eficiência na cozinha. Com uma potência robusta de 550W e três níveis de velocidade, este aparelho garante resultados impecáveis no preparo de sucos, vitaminas, molhos e diversas receitas do seu cotidiano. A função pulsar oferece o controle necessário para triturar ingredientes com precisão. Sua jarra resistente possui capacidade total de 2,2 litros, ideal para servir toda a família com rapidez e facilidade. Além de sua alta performance, o design moderno e arrojado confere um toque de estilo e sofisticação à sua bancada. Invista em um eletrodoméstico durável, que combina funcionalidade excepcional e beleza, otimizando o seu tempo e transformando a experiência de cozinhar em algo muito mais prazeroso e ágil.",
+      "imagens": [
+        "Liquidificador Turbo Power Mondial Vermelho 1.png"
+      ],
+      "id": "l1",
+      "preco": 129.9,
+      "peso": null,
+      "descricaoCurta": "Liquidificador Mondial Turbo Power de 550W: potência, 3 velocidades e jarra de 2,2L. Design moderno e eficiente para preparar sucos e receitas rápidas no seu dia a dia."
+    },
+    {
+      "nome": "Liquidificador Simples",
+      "categorias": [
+        "Liquidificadores"
+      ],
+      "descricao": "Otimize o seu dia a dia na cozinha com este liquidificador simples e extremamente funcional. Projetado para quem busca praticidade sem complicações, ele é a solução perfeita para o preparo ágil de sucos refrescantes, vitaminas nutritivas e diversas receitas rápidas. Seu design compacto permite que ele se acomode perfeitamente em qualquer espaço da bancada, sendo um aliado indispensável para quem não abre mão de eficiência na rotina. Com uma operação intuitiva e descomplicada, este aparelho foi desenvolvido pensando na sua facilidade de uso, tornando o momento de cozinhar muito mais prazeroso e dinâmico. Adquira um equipamento versátil que combina durabilidade com um desempenho consistente, garantindo resultados excelentes em cada utilização. Ideal para quem valoriza a agilidade e a organização na hora de preparar bebidas saudáveis e saborosas para toda a família.",
+      "imagens": [
+        "Liquidicador Simples 1.png"
+      ],
+      "id": "l2",
+      "preco": 100,
+      "peso": null,
+      "descricaoCurta": "Liquidificador compacto, prático e eficiente, ideal para preparar sucos e vitaminas com agilidade no seu cotidiano. Funcional, fácil de usar e perfeito para qualquer cozinha."
+    },
+    {
+      "nome": "Liquidificador Mondial Tradicional",
+      "categorias": [
+        "Liquidificadores"
+      ],
+      "descricao": "O Liquidificador Mondial Tradicional é a escolha perfeita para quem busca praticidade e eficiência na rotina da cozinha. Com uma potência adequada para o seu dia a dia, este eletrodoméstico foi desenvolvido para facilitar o preparo de sucos, vitaminas, shakes e receitas leves com rapidez e qualidade. Sua capacidade é ideal para atender às necessidades da família, garantindo misturas homogêneas de forma simples e intuitiva. Com o selo de confiança da marca Mondial, você garante um aparelho durável, compacto e que otimiza o seu tempo durante o preparo dos alimentos. Seja para um café da manhã reforçado ou para preparar acompanhamentos saborosos, conte com a versatilidade deste liquidificador para transformar a sua experiência culinária, unindo excelente desempenho, facilidade de limpeza e um design pensado especialmente para o seu bem-estar diário.",
+      "imagens": [
+        "Liquidificador Mondial 1.png"
+      ],
+      "id": "l3",
+      "preco": 119.9,
+      "peso": null,
+      "descricaoCurta": "Liquidificador Mondial prático e eficiente, ideal para preparar sucos, vitaminas e receitas leves no dia a dia com agilidade, durabilidade e facilidade de manuseio."
+    },
+    {
+      "id": "c1",
+      "nome": "Cafeteira Mundial",
+      "categorias": [
+        "Cafeteiras"
+      ],
+      "descricao": "Desfrute de momentos mais práticos e saborosos com a Cafeteira Mundial, a aliada perfeita para o seu dia a dia. Com um design funcional e compacto, ela foi desenvolvida para otimizar o espaço na sua bancada sem abrir mão da eficiência necessária para preparar um café fresco rapidamente. Ideal para quem busca agilidade na rotina matinal ou uma pausa reconfortante durante o trabalho, este eletrodoméstico combina elegância e simplicidade, integrando-se harmoniosamente à decoração de qualquer cozinha moderna. Valorize sua experiência com a bebida mais amada do país utilizando um equipamento que prioriza a facilidade no preparo e a qualidade no resultado final. Garanta mais conveniência e aproveite o aroma inconfundível de um café feito na hora, com a praticidade que você merece em todas as suas manhãs.",
+      "imagens": [
+        "Cafeteira mundial.jpg"
+      ],
+      "preco": 149.9,
+      "peso": null,
+      "descricaoCurta": "Prática e compacta, a Cafeteira Mundial oferece agilidade no preparo diário do seu café com um design funcional que embeleza e combina perfeitamente com qualquer cozinha."
+    },
+    {
+      "id": "c2",
+      "nome": "Cafeteira Elétrica com Timer",
+      "categorias": [
+        "Cafeteiras"
+      ],
+      "descricao": "Desfrute da máxima conveniência e do aroma irresistível de café fresco todas as manhãs com a Cafeteira Elétrica com Timer. Projetada para integrar-se perfeitamente à sua rotina e à decoração de sua cozinha, esta cafeteira programável permite que você configure o horário exato em que deseja ter seu café pronto, eliminando esperas e otimizando seu tempo. Seu design moderno e elegante não apenas embeleza o ambiente, mas também reflete a funcionalidade sofisticada do aparelho. Perfeita para quem valoriza a praticidade sem abrir mão do prazer de um café impecável e feito na hora, esta cafeteira é a escolha ideal para começar o dia com energia e sabor. Experimente a diferença de ter seu café esperando por você, quente e fresco, no momento perfeito.",
+      "imagens": [
+        "Cafeteira Elétrica Electrolux Ecm25 Experience Programável Com Timer Preto E Inox.jpg"
+      ],
+      "preco": 329.9,
+      "peso": null,
+      "descricaoCurta": "Cafeteira programável com timer, garantindo café fresco e pronto na hora desejada. Design moderno e elegante para sua cozinha. Praticidade e sabor a cada xícara."
+    },
+    {
+      "id": "c3",
+      "nome": "Cafeteira Master",
+      "categorias": [
+        "Cafeteiras"
+      ],
+      "descricao": "A Cafeteira Master é a solução perfeita para quem não abre mão de um café de qualidade no dia a dia, mesmo com a rotina agitada. Com um design focado na eficiência, este modelo potente garante o preparo de bebidas saborosas de forma rápida e descomplicada. Seja para começar a manhã com energia ou para servir visitas, você terá um excelente rendimento em cada xícara. A facilidade de operação é um dos seus grandes diferenciais, tornando o seu momento do café muito mais prático e prazeroso. Aproveite a combinação ideal entre alta performance e simplicidade, elevando a experiência da sua rotina com um equipamento robusto, desenvolvido para proporcionar resultados consistentes e um sabor inigualável em cada dose preparada.",
+      "imagens": [
+        "Cafeteira Master.jpg"
+      ],
+      "preco": 189.9,
+      "peso": null,
+      "descricaoCurta": "Prepare cafés saborosos com rapidez e eficiência. A Cafeteira Master é a escolha ideal para quem busca alta performance, praticidade e um rendimento superior em sua rotina diária."
+    },
+    {
+      "id": "c4",
+      "nome": "Cafeteira Dupla",
+      "categorias": [
+        "Cafeteiras"
+      ],
+      "descricao": "Desfrute de muito mais praticidade e agilidade na sua rotina com a Cafeteira Dupla, a solução ideal para quem busca eficiência no preparo de bebidas. Projetada para otimizar o seu tempo, este modelo permite preparar duas porções de café simultaneamente, sendo a escolha perfeita para famílias que desejam compartilhar bons momentos ou para ambientes corporativos que exigem produtividade durante o expediente. Com um design pensado para o uso diário, ela garante que ninguém precise esperar para saborear um café fresquinho e revigorante. Simplifique o seu cotidiano, economize minutos preciosos e garanta qualidade em cada xícara servida. Invista em um eletrodoméstico versátil que une conveniência e performance, transformando o modo como você aproveita sua pausa diária para o café.",
+      "imagens": [
+        "Cafeteira Dupla.jpg"
+      ],
+      "preco": 249.9,
+      "peso": null,
+      "descricaoCurta": "Prepare duas xícaras de café simultaneamente com esta cafeteira prática e eficiente, perfeita para otimizar seu tempo em família ou aumentar a produtividade no escritório."
+    }
+  ]
+}

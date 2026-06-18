@@ -1,0 +1,274 @@
+/* header {
+  background-color: #1B5C88;
+  padding: 1rem 0;
+  display: flex;
+} */
+
+header {
+  background-color: var(--corPrincipal);
+  padding: 12px 0;
+  box-shadow: var(--shadow-md);
+  z-index: 100;
+  position: relative;
+}
+
+
+/* header svg {
+  color: #ffffff;
+
+} */
+
+header svg {
+  color: #ffffff;
+}
+
+/* .icone_lupa {
+  color: #000000;
+  height: 24px;
+  position: absolute;
+  left: 9px;
+  top: 9px;
+  fill: #b0b0b0;
+}
+
+header h1 {
+  color: white;
+} */
+
+
+
+.container_geral {
+  display: flex;
+  justify-content: space-between;
+  width: 90%;
+  /* max-width: 1440px; */
+  /* background-color: aquamarine; */
+  max-width: 1400px;
+  margin: 0 auto;
+  /* height: 100%; */
+  align-items: center;
+}
+
+.container_header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+
+.me-auto {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.icone_home {
+  /* height: 50px; */
+  height: 36px;
+  width: auto;
+  cursor: pointer;
+  transition: transform 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275), color 0.2s;
+  color: #ffffff;
+}
+
+/* .logo_header {
+  height: 60px;
+  cursor: pointer;
+} */
+
+.icone_home:hover {
+  transform: scale(1.1);
+  color: #e2e8f0;
+}
+
+.busca {
+  position: relative;
+  width: 100%;
+  max-width: 460px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  /* max-width: 500px;
+  height: 42px; */
+}
+
+.busca svg {
+  width: 18px;
+  height: 18px;
+  position: absolute;
+  left: 14px;
+  color: rgba(255, 255, 255, 0.65);
+  transition: color 0.3s;
+  pointer-events: none;
+
+  /* width: 26px;
+  position: absolute;
+  top: 5px;
+  left: 10px;
+  fill: #000000;
+  color: #000000; */
+}
+
+.input-pesquisa {
+  height: 40px;
+  width: 100%;
+  border-radius: var(--radius-md);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  background-color: rgba(255, 255, 255, 0.15);
+  color: #ffffff;
+  padding-left: 44px;
+  padding-right: 16px;
+  font-size: 15px;
+  outline: none;
+  transition: all 0.3s ease;
+  /* height: 36px;
+  width: 100%;
+  border-radius: 10px;
+  padding-left: 40px; */
+}
+
+.input-pesquisa::placeholder {
+  color: rgba(255, 255, 255, 0.65);
+}
+
+.input-pesquisa:focus {
+  background-color: #ffffff;
+  color: #1e293b;
+  border-color: #ffffff;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.15);
+}
+
+.busca:focus-within svg {
+  color: var(--corPrincipal);
+}
+
+.botoes_direita {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  /* display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-top: .5rem; */
+}
+
+.botoes_direita button {
+  background-color: transparent;
+  border: none;
+  padding: 0;
+  display: flex;
+  align-items: center;
+
+  /* background-color: transparent;
+  border: none; */
+}
+
+.add {
+  color: #ffffff;
+  cursor: pointer;
+  height: 30px;
+  width: auto;
+  transition: transform 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275), color 0.2s;
+  /* color: white;
+  cursor: pointer;
+  height: 35px; */
+}
+
+.add:hover {
+  transform: scale(1.1);
+  color: #e2e8f0;
+}
+
+.logout {
+  color: #ffffff;
+  cursor: pointer;
+  width: 32px;
+  height: auto;
+  transition: transform 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275), color 0.2s;
+  /* color: white;
+  cursor: pointer;
+  width: 40px; */
+}
+
+/* @media screen and (max-width: 768px) {
+  .me-auto {
+    align-items: center;
+  } */
+
+.logout:hover {
+  transform: scale(1.1);
+  color: #fca5a5;
+}
+
+/* .DomusEletro {
+    margin: 1rem 0;
+    width: 20px;
+  } */
+
+.logoDomus {
+  height: 32px;
+  width: auto;
+  object-fit: contain;
+  transition: transform 0.2s ease;
+}
+
+/* .logoDomus {
+    margin: 1rem 0;
+  } */
+
+.logoDomus:hover {
+  transform: scale(1.05);
+}
+
+/* .box_busca {
+    width: 100%;
+  } */
+
+/* Responsive Overrides */
+@media screen and (max-width: 768px) {
+  .me-auto {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 16px;
+    padding: 10px 0;
+  }
+
+  /* .conteudo-nav .box_busca {
+    margin: 20px 0;
+  } */
+
+  .busca {
+    max-width: 100%;
+  }
+
+  /* button .navbar-toggler-icon {
+    background-image: url(../../assets/bars-solid-full.svg);
+  } */
+
+  .botoes_direita {
+    justify-content: flex-end;
+    margin-top: 8px;
+  }
+
+  .navbar-toggler {
+    border-color: rgba(255, 255, 255, 0.5) !important;
+    padding: 6px 10px;
+    /* border-color: #ffffff; */
+  }
+
+  .navbar-toggler:focus {
+    box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.25) !important;
+    /* box-shadow: 0px 0px 5px lightblue; */
+  }
+
+  /* .categoria_img {
+    margin-top: 10px;
+  } */
+
+  .navbar-toggler-icon {
+    filter: invert(1);
+    /* make toggle icon white */
+  }
+
+}

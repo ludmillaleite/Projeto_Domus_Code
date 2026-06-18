@@ -1,0 +1,110 @@
+/* .cards{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10%;
+  justify-content: center;
+  font-size: small;
+} */
+
+.card_produto{
+  width: 300px;
+  height: 420px;
+  background-color: #ffffff;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--corBorder);
+  box-shadow: var(--shadow-md);
+  transition: transform 0.3s cubic-bezier(0.25, 0.8, 0.25, 1), box-shadow 0.3s, border-color 0.3s;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+/* .card_produto{
+  width: 350px;
+  height: 500px;
+  background-color: #ffffff;
+  border-radius: 30px;
+  text-align: center;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 10px;
+  margin-bottom: 100px;
+  box-shadow: 0 4px 4px 2px #00000025;
+} */
+
+.card_produto:hover{
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-x1);
+  border-color: rgba(27,92,136,0.3);
+}
+
+.card_produto_img_container{
+  display: flex;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.card_produto_img_container img{
+  transform: scale(1.05);
+  height: 200px;
+  
+}
+
+.card_produto_content{
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  box-sizing: border-box;
+  justify-content: space-between;
+}
+
+.card_produto_content h2{
+  font-size: 18px;
+  font-weight: 700;
+  color: #1e293b;
+  margin: 0 0 8px 0;
+  overflow: hidden;
+}
+
+.card_produto_content p {
+  font-size: 14px;
+  color: var(--corMuted);
+  line-height: 1.5;
+  margin: 0 0 16px 0;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  flex-grow: 1;
+}
+
+.card_produto_footer {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.card_produto_preco {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--corPrincipal);
+  display: inline-block;
+}
+
+
+
+/* .card_produto img{
+  max-height: 210px;
+  margin-top: 10px;
+} */
+
+
+/* .card_produto p,
+.card_produto span{
+  font-size: 18px;
+  width: 90%;
+} */

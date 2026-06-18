@@ -1,0 +1,85 @@
+/* body {
+  font-family: var(--fontComplementar);
+  background-color: var(--corBackground);
+}
+
+.card {
+  max-width: 500px;
+  margin: 0 1rem;
+} */
+
+section.min-vh-100 {
+  min-height: calc(100vh - var(--alturaRodape) - 72px) !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+.card {
+  max-width: 440px;
+  background-color: #ffffff !important;
+  border-radius: var(--radius-lg) !important;
+  border: 1px solid var(--corBorder) !important;
+  box-shadow: var(--shadow-xl) !important;
+  padding: 40px !important;
+  margin: 0 auto;
+}
+.card h3 {
+  font-size: 28px;
+  font-weight: 800;
+  color: var(--corFontEscura);
+  margin-bottom: 24px;
+}
+.form-group label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #475569;
+  margin-bottom: 6px;
+  display: block;
+}
+.form-control {
+  height: 44px;
+  border-radius: var(--radius-md) !important;
+  border: 1px solid #cbd5e1 !important;
+  background-color: #f8fafc !important;
+  padding: 10px 16px !important;
+  font-size: 15px !important;
+  color: #1e293b !important;
+  transition: all 0.2s ease !important;
+}
+.form-control:focus {
+  background-color: #ffffff !important;
+  border-color: var(--corPrincipal) !important;
+  box-shadow: 0 0 0 3px rgba(27, 92, 136, 0.15) !important;
+  outline: none !important;
+}
+.alert-danger {
+  border-radius: var(--radius-sm);
+  font-size: 14px;
+  padding: 10px 16px;
+  margin-bottom: 20px;
+}
+/* Submit button within Login */
+.card button.botaoSubmit {
+  margin-top: 10px;
+  width: 100%;
+  height: 44px;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: var(--radius-md);
+  background-color: var(--corPrincipal);
+  color: #ffffff;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 4px 6px -1px rgba(27, 92, 136, 0.2);
+  transition: all 0.2s ease;
+}
+.card button.botaoSubmit:hover {
+  background-color: var(--corPrincipalHover);
+  transform: translateY(-1px);
+  box-shadow: 0 10px 15px -3px rgba(27, 92, 136, 0.3);
+}
+.card button.botaoSubmit:active {
+  transform: translateY(0);
+}
